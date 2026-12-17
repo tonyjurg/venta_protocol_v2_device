@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://tonyjurg.github.io/venta_protocol_v2_device/
+    about: Read the documentation before opening an issue.
+  - name: Repository
+    url: https://github.com/tonyjurg/venta_protocol_v2_device
+    about: View the project source, README, and examples.
