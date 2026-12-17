@@ -6,3 +6,6 @@ contact_links:
   - name: Repository
     url: https://github.com/tonyjurg/venta_protocol_v2_device
     about: View the project source, README, and examples.
+  - name: Report a security vulnerability privately
+    url: https://github.com/tonyjurg/parasha-gematria-browser/security/advisories
+    about: Use private vulnerability reporting for security concerns.
